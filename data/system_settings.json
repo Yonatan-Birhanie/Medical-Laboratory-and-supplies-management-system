@@ -1,0 +1,23 @@
+{
+    "labName": "MedLab Clinical Laboratory",
+    "address": "Dessie, Amhara Region, Ethiopia",
+    "phone": "0946286771",
+    "email": "info@medlab.com",
+    "workingHoursStart": "08:00",
+    "workingHoursEnd": "17:00",
+    "workingDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+    ],
+    "currency": "ETB",
+    "maintenanceMode": false,
+    "allowOnlineBooking": true,
+    "maxDailyCapacity": 100,
+    "autoBackup": true,
+    "backupFrequency": "daily",
+    "updatedAt": "2026-03-01T08:00:00.000Z"
+}

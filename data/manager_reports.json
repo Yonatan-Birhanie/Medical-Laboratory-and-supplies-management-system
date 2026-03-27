@@ -1,0 +1,357 @@
+[
+  {
+    "id": 1771916267710,
+    "submittedAt": "2026-02-24T06:57:47.710Z",
+    "period": "daily",
+    "summary": {
+      "totalRevenue": 94,
+      "totalTransactions": 14,
+      "totalPaid": 2,
+      "totalPending": 12,
+      "totalRejected": 0,
+      "totalFree": 0,
+      "byCash": 1,
+      "byMobile": 1,
+      "byInsurance": 0,
+      "byFree": 0
+    },
+    "reportRows": [
+      {
+        "date": "2026-02-24",
+        "totalRevenue": 38.5,
+        "totalTransactions": 1,
+        "paid": 1,
+        "pending": 0,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-23",
+        "totalRevenue": 0,
+        "totalTransactions": 1,
+        "paid": 0,
+        "pending": 1,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-20",
+        "totalRevenue": 0,
+        "totalTransactions": 8,
+        "paid": 0,
+        "pending": 8,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-19",
+        "totalRevenue": 55.5,
+        "totalTransactions": 4,
+        "paid": 1,
+        "pending": 3,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 1,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 0
+      }
+    ]
+  },
+  {
+    "id": 1772203097192,
+    "submittedAt": "2026-02-27T14:38:17.192Z",
+    "period": "daily",
+    "summary": {
+      "totalRevenue": 194.5,
+      "totalTransactions": 16,
+      "totalPaid": 5,
+      "totalPending": 6,
+      "totalRejected": 3,
+      "totalFree": 2,
+      "byCash": 2,
+      "byMobile": 2,
+      "byInsurance": 1,
+      "byFree": 2
+    },
+    "reportRows": [
+      {
+        "date": "2026-02-26",
+        "totalRevenue": 18,
+        "totalTransactions": 2,
+        "paid": 1,
+        "pending": 1,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-24",
+        "totalRevenue": 38.5,
+        "totalTransactions": 1,
+        "paid": 1,
+        "pending": 0,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-23",
+        "totalRevenue": 0,
+        "totalTransactions": 1,
+        "paid": 0,
+        "pending": 0,
+        "rejected": 1,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-20",
+        "totalRevenue": 0,
+        "totalTransactions": 8,
+        "paid": 0,
+        "pending": 5,
+        "rejected": 1,
+        "free": 2,
+        "byCash": 0,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 2
+      },
+      {
+        "date": "2026-02-19",
+        "totalRevenue": 138,
+        "totalTransactions": 4,
+        "paid": 3,
+        "pending": 0,
+        "rejected": 1,
+        "free": 0,
+        "byCash": 2,
+        "byMobile": 0,
+        "byInsurance": 1,
+        "byFree": 0
+      }
+    ]
+  },
+  {
+    "id": 1772203105651,
+    "submittedAt": "2026-02-27T14:38:25.651Z",
+    "period": "monthly",
+    "summary": {
+      "totalRevenue": 194.5,
+      "totalTransactions": 16,
+      "totalPaid": 5,
+      "totalPending": 6,
+      "totalRejected": 3,
+      "totalFree": 2,
+      "byCash": 2,
+      "byMobile": 2,
+      "byInsurance": 1,
+      "byFree": 2
+    },
+    "reportRows": [
+      {
+        "date": "2026-02",
+        "totalRevenue": 194.5,
+        "totalTransactions": 16,
+        "paid": 5,
+        "pending": 6,
+        "rejected": 3,
+        "free": 2,
+        "byCash": 2,
+        "byMobile": 2,
+        "byInsurance": 1,
+        "byFree": 2
+      }
+    ]
+  },
+  {
+    "id": 1772733677569,
+    "submittedAt": "2026-03-05T18:01:17.569Z",
+    "period": "daily",
+    "summary": {
+      "totalRevenue": 225,
+      "totalTransactions": 16,
+      "totalPaid": 6,
+      "totalPending": 5,
+      "totalRejected": 3,
+      "totalFree": 2,
+      "byCash": 3,
+      "byMobile": 2,
+      "byInsurance": 1,
+      "byFree": 2
+    },
+    "reportRows": [
+      {
+        "date": "2026-02-26",
+        "totalRevenue": 18,
+        "totalTransactions": 2,
+        "paid": 1,
+        "pending": 1,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-24",
+        "totalRevenue": 38.5,
+        "totalTransactions": 1,
+        "paid": 1,
+        "pending": 0,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-23",
+        "totalRevenue": 0,
+        "totalTransactions": 1,
+        "paid": 0,
+        "pending": 0,
+        "rejected": 1,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-20",
+        "totalRevenue": 30.5,
+        "totalTransactions": 8,
+        "paid": 1,
+        "pending": 4,
+        "rejected": 1,
+        "free": 2,
+        "byCash": 1,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 2
+      },
+      {
+        "date": "2026-02-19",
+        "totalRevenue": 138,
+        "totalTransactions": 4,
+        "paid": 3,
+        "pending": 0,
+        "rejected": 1,
+        "free": 0,
+        "byCash": 2,
+        "byMobile": 0,
+        "byInsurance": 1,
+        "byFree": 0
+      }
+    ]
+  },
+  {
+    "id": 1773058779928,
+    "submittedAt": "2026-03-09T12:19:39.928Z",
+    "period": "daily",
+    "summary": {
+      "totalRevenue": 255.5,
+      "totalTransactions": 16,
+      "totalPaid": 7,
+      "totalPending": 4,
+      "totalRejected": 3,
+      "totalFree": 2,
+      "byCash": 3,
+      "byMobile": 3,
+      "byInsurance": 1,
+      "byFree": 2
+    },
+    "reportRows": [
+      {
+        "date": "2026-02-26",
+        "totalRevenue": 18,
+        "totalTransactions": 2,
+        "paid": 1,
+        "pending": 1,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-24",
+        "totalRevenue": 38.5,
+        "totalTransactions": 1,
+        "paid": 1,
+        "pending": 0,
+        "rejected": 0,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-23",
+        "totalRevenue": 0,
+        "totalTransactions": 1,
+        "paid": 0,
+        "pending": 0,
+        "rejected": 1,
+        "free": 0,
+        "byCash": 0,
+        "byMobile": 0,
+        "byInsurance": 0,
+        "byFree": 0
+      },
+      {
+        "date": "2026-02-20",
+        "totalRevenue": 61,
+        "totalTransactions": 8,
+        "paid": 2,
+        "pending": 3,
+        "rejected": 1,
+        "free": 2,
+        "byCash": 1,
+        "byMobile": 1,
+        "byInsurance": 0,
+        "byFree": 2
+      },
+      {
+        "date": "2026-02-19",
+        "totalRevenue": 138,
+        "totalTransactions": 4,
+        "paid": 3,
+        "pending": 0,
+        "rejected": 1,
+        "free": 0,
+        "byCash": 2,
+        "byMobile": 0,
+        "byInsurance": 1,
+        "byFree": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "log_001",
+    "action": "User Created",
+    "performedBy": "Yonatan Birhanie",
+    "targetUser": "Abenezer Ayele",
+    "details": "Created new receptionist account",
+    "timestamp": "2025-03-20T10:00:00.000Z"
+  },
+  {
+    "id": "log_002",
+    "action": "User Created",
+    "performedBy": "Yonatan Birhanie",
+    "targetUser": "Fuad Nuru",
+    "details": "Created new accountant account",
+    "timestamp": "2025-04-10T09:00:00.000Z"
+  },
+  {
+    "id": "log_003",
+    "action": "Role Changed",
+    "performedBy": "Yonatan Birhanie",
+    "targetUser": "Sara Tadesse",
+    "details": "Changed role from receptionist to manager",
+    "timestamp": "2025-05-01T08:30:00.000Z"
+  },
+  {
+    "id": "log_004",
+    "action": "User Deactivated",
+    "performedBy": "Yonatan Birhanie",
+    "targetUser": "Hana Mekonnen",
+    "details": "Account deactivated due to leave",
+    "timestamp": "2026-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "log_005",
+    "action": "Settings Updated",
+    "performedBy": "Yonatan Birhanie",
+    "targetUser": null,
+    "details": "Updated working hours to 08:00 - 17:00",
+    "timestamp": "2026-02-15T11:00:00.000Z"
+  },
+  {
+    "id": "log_006",
+    "action": "Settings Updated",
+    "performedBy": "Yonatan Birhanie",
+    "targetUser": null,
+    "details": "Enabled auto backup feature",
+    "timestamp": "2026-03-01T08:00:00.000Z"
+  },
+  {
+    "id": "log_1773149062822",
+    "action": "User Deleted",
+    "performedBy": "System Admin",
+    "targetUser": "Hana Mekonnen",
+    "details": "Permanently deleted receptionist account",
+    "timestamp": "2026-03-10T13:24:22.822Z"
+  },
+  {
+    "id": "log_1773149175639",
+    "action": "User Updated",
+    "performedBy": "System Admin",
+    "targetUser": "Sara Tadesse",
+    "details": "Name updated",
+    "timestamp": "2026-03-10T13:26:15.639Z"
+  },
+  {
+    "id": "log_1773386271538",
+    "action": "User Updated",
+    "performedBy": "System Admin",
+    "targetUser": "Dawit Kebede",
+    "details": "Name updated; Email updated",
+    "timestamp": "2026-03-13T07:17:51.541Z"
+  },
+  {
+    "id": "log_1773386279289",
+    "action": "User Deactivated",
+    "performedBy": "System Admin",
+    "targetUser": "Yonatan Birhanie",
+    "details": "Status changed from active to inactive",
+    "timestamp": "2026-03-13T07:17:59.290Z"
+  },
+  {
+    "id": "log_1773386281998",
+    "action": "User Activated",
+    "performedBy": "System Admin",
+    "targetUser": "Yonatan Birhanie",
+    "details": "Status changed from inactive to active",
+    "timestamp": "2026-03-13T07:18:01.999Z"
+  },
+  {
+    "id": "log_1773386286465",
+    "action": "User Deactivated",
+    "performedBy": "System Admin",
+    "targetUser": "Fuad Nuru",
+    "details": "Status changed from active to inactive",
+    "timestamp": "2026-03-13T07:18:06.465Z"
+  },
+  {
+    "id": "log_1773386293427",
+    "action": "User Deactivated",
+    "performedBy": "System Admin",
+    "targetUser": "Abenezer Ayele",
+    "details": "Status changed from active to inactive",
+    "timestamp": "2026-03-13T07:18:13.427Z"
+  },
+  {
+    "id": "log_1773386297802",
+    "action": "User Deactivated",
+    "performedBy": "System Admin",
+    "targetUser": "Yonatan Birhanie",
+    "details": "Status changed from active to inactive",
+    "timestamp": "2026-03-13T07:18:17.802Z"
+  },
+  {
+    "id": "log_1773386299087",
+    "action": "User Activated",
+    "performedBy": "System Admin",
+    "targetUser": "Yonatan Birhanie",
+    "details": "Status changed from inactive to active",
+    "timestamp": "2026-03-13T07:18:19.087Z"
+  },
+  {
+    "id": "log_1773386300530",
+    "action": "User Activated",
+    "performedBy": "System Admin",
+    "targetUser": "Abenezer Ayele",
+    "details": "Status changed from inactive to active",
+    "timestamp": "2026-03-13T07:18:20.530Z"
+  },
+  {
+    "id": "log_1773386385115",
+    "action": "User Activated",
+    "performedBy": "System Admin",
+    "targetUser": "Fuad Nuru",
+    "details": "Status changed from inactive to active",
+    "timestamp": "2026-03-13T07:19:45.115Z"
+  },
+  {
+    "id": "log_1773386415965",
+    "action": "Role Changed",
+    "performedBy": "System Admin",
+    "targetUser": "meba Tadesse",
+    "details": "Role changed from manager to admin",
+    "timestamp": "2026-03-13T07:20:15.965Z"
+  },
+  {
+    "id": "log_1773387283465",
+    "action": "User Deactivated",
+    "performedBy": "System Admin",
+    "targetUser": "Fuad Nuru",
+    "details": "Status changed from active to inactive",
+    "timestamp": "2026-03-13T07:34:43.465Z"
+  },
+  {
+    "id": "log_1774641871496",
+    "action": "User Deactivated",
+    "performedBy": "System Admin",
+    "targetUser": "Yonatan Birhanie",
+    "details": "Status changed from active to inactive",
+    "timestamp": "2026-03-27T20:04:31.496Z"
+  },
+  {
+    "id": "log_1774641942126",
+    "action": "User Created",
+    "performedBy": "System Admin",
+    "targetUser": "dagim welde",
+    "details": "Created new manager account",
+    "timestamp": "2026-03-27T20:05:42.126Z"
+  }
+]

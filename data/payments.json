@@ -1,0 +1,111 @@
+[
+  {
+    "notificationId": 1771541817452,
+    "status": "paid",
+    "paymentMethod": "cash",
+    "details": {
+      "confirmedAt": "2026-02-24T06:43:52.020Z"
+    },
+    "verifiedAt": "2026-02-24T06:43:52.064Z"
+  },
+  {
+    "notificationId": 1771915580609,
+    "status": "paid",
+    "paymentMethod": "mobile_banking",
+    "details": {
+      "transactionRef": "123456"
+    },
+    "verifiedAt": "2026-02-24T06:48:06.039Z"
+  },
+  {
+    "notificationId": 1771541817462,
+    "status": "rejected",
+    "paymentMethod": "none",
+    "details": {
+      "reason": "Rejected"
+    },
+    "verifiedAt": "2026-02-24T06:59:33.306Z"
+  },
+  {
+    "notificationId": 1771542141867,
+    "status": "paid",
+    "paymentMethod": "cash",
+    "details": {
+      "confirmedAt": "2026-02-24T07:00:03.266Z"
+    },
+    "verifiedAt": "2026-02-24T07:00:03.288Z"
+  },
+  {
+    "notificationId": 1771542488404,
+    "status": "paid",
+    "paymentMethod": "insurance",
+    "details": {
+      "provider": "Ethiopian Airlines",
+      "policyNumber": "pol-00121234"
+    },
+    "verifiedAt": "2026-02-24T07:00:37.904Z"
+  },
+  {
+    "notificationId": 1771594575353,
+    "status": "rejected",
+    "paymentMethod": "none",
+    "details": {
+      "reason": "this information is not full"
+    },
+    "verifiedAt": "2026-02-24T07:01:22.442Z"
+  },
+  {
+    "notificationId": 1771595996444,
+    "status": "free",
+    "paymentMethod": "free",
+    "details": {
+      "reason": "Exempted"
+    },
+    "verifiedAt": "2026-02-24T07:01:42.055Z"
+  },
+  {
+    "notificationId": 1771605041335,
+    "status": "free",
+    "paymentMethod": "free",
+    "details": {
+      "reason": "satff"
+    },
+    "verifiedAt": "2026-02-24T07:01:52.667Z"
+  },
+  {
+    "notificationId": 1771836444186,
+    "status": "rejected",
+    "paymentMethod": "none",
+    "details": {
+      "reason": "Rejected"
+    },
+    "verifiedAt": "2026-02-24T08:10:17.477Z"
+  },
+  {
+    "notificationId": 1772116259758,
+    "status": "paid",
+    "paymentMethod": "mobile_banking",
+    "details": {
+      "transactionRef": "12345"
+    },
+    "verifiedAt": "2026-02-26T14:32:31.055Z"
+  },
+  {
+    "notificationId": 1771594595462,
+    "status": "paid",
+    "paymentMethod": "cash",
+    "details": {
+      "confirmedAt": "2026-03-05T17:52:48.326Z"
+    },
+    "verifiedAt": "2026-03-05T17:52:48.349Z"
+  },
+  {
+    "notificationId": 1771595226716,
+    "status": "paid",
+    "paymentMethod": "mobile_banking",
+    "details": {
+      "transactionRef": "12345"
+    },
+    "verifiedAt": "2026-03-09T12:08:39.587Z"
+  }
+]

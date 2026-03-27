@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cbc",
+    "name": "Complete Blood Count (CBC)",
+    "price": 15.5,
+    "category": "Hematology"
+  },
+  {
+    "id": "esr",
+    "name": "Erythrocyte Sedimentation Rate (ESR)",
+    "price": 8,
+    "category": "Hematology"
+  },
+  {
+    "id": "coag",
+    "name": "Coagulation Profile",
+    "price": 22,
+    "category": "Hematology"
+  },
+  {
+    "id": "bmp",
+    "name": "Basic Metabolic Panel (BMP)",
+    "price": 25,
+    "category": "Chemistry"
+  },
+  {
+    "id": "lipid",
+    "name": "Lipid Panel",
+    "price": 18,
+    "category": "Chemistry"
+  },
+  {
+    "id": "lft",
+    "name": "Liver Function Test (LFT)",
+    "price": 20,
+    "category": "Chemistry"
+  },
+  {
+    "id": "rft",
+    "name": "Renal Function Test (RFT)",
+    "price": 22,
+    "category": "Chemistry"
+  },
+  {
+    "id": "fbs",
+    "name": "Fasting Blood Sugar (FBS)",
+    "price": 6,
+    "category": "Chemistry"
+  },
+  {
+    "id": "hba1c",
+    "name": "HbA1c (Glycated Hemoglobin)",
+    "price": 28,
+    "category": "Chemistry"
+  },
+  {
+    "id": "hiv",
+    "name": "HIV 1 & 2 Test",
+    "price": 30,
+    "category": "Serology"
+  },
+  {
+    "id": "hbsag",
+    "name": "Hepatitis B Surface Antigen",
+    "price": 15,
+    "category": "Serology"
+  },
+  {
+    "id": "hcv",
+    "name": "Hepatitis C Antibody",
+    "price": 18,
+    "category": "Serology"
+  },
+  {
+    "id": "crp",
+    "name": "C-Reactive Protein (CRP)",
+    "price": 14,
+    "category": "Serology"
+  },
+  {
+    "id": "widal",
+    "name": "Widal Test",
+    "price": 12,
+    "category": "Serology"
+  },
+  {
+    "id": "aso",
+    "name": "Anti-Streptolysin O (ASO)",
+    "price": 14,
+    "category": "Serology"
+  },
+  {
+    "id": "covid",
+    "name": "COVID-19 PCR",
+    "price": 40,
+    "category": "Microbiology"
+  },
+  {
+    "id": "urine",
+    "name": "Urine Culture & Sensitivity",
+    "price": 25,
+    "category": "Microbiology"
+  },
+  {
+    "id": "stool",
+    "name": "Stool Examination",
+    "price": 8,
+    "category": "Microbiology"
+  },
+  {
+    "id": "afb",
+    "name": "AFB (TB Smear)",
+    "price": 10,
+    "category": "Microbiology"
+  },
+  {
+    "id": "tsh",
+    "name": "Thyroid Stimulating Hormone (TSH)",
+    "price": 35,
+    "category": "Hormones"
+  },
+  {
+    "id": "ft4",
+    "name": "Free T4",
+    "price": 30,
+    "category": "Hormones"
+  },
+  {
+    "id": "preg",
+    "name": "Pregnancy Test (Beta hCG)",
+    "price": 20,
+    "category": "Hormones"
+  },
+  {
+    "id": "psa",
+    "name": "Prostate Specific Antigen (PSA)",
+    "price": 40,
+    "category": "Hormones"
+  },
+  {
+    "id": "blood_grouping_rh_1773058019346",
+    "name": "Blood Grouping & Rh",
+    "price": 10,
+    "category": "Hematology"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "usr_001",
+    "fullName": "Yonatan Birhanie",
+    "email": "yonatan@medlab.com",
+    "phone": "0946286771",
+    "role": "admin",
+    "status": "inactive",
+    "createdAt": "2025-01-15T08:00:00.000Z",
+    "lastLogin": "2026-03-10T09:30:00.000Z"
+  },
+  {
+    "id": "usr_002",
+    "fullName": "Abenezer Ayele",
+    "email": "abenezer@medlab.com",
+    "phone": "0936517354",
+    "role": "receptionist",
+    "status": "active",
+    "createdAt": "2025-03-20T10:00:00.000Z",
+    "lastLogin": "2026-03-09T14:20:00.000Z"
+  },
+  {
+    "id": "usr_003",
+    "fullName": "Fuad Nuru",
+    "email": "fuad@medlab.com",
+    "phone": "0968877554",
+    "role": "accountant",
+    "status": "inactive",
+    "createdAt": "2025-04-10T09:00:00.000Z",
+    "lastLogin": "2026-03-08T11:15:00.000Z"
+  },
+  {
+    "id": "usr_004",
+    "fullName": "meba Tadesse",
+    "email": "sara@medlab.com",
+    "phone": "0912345678",
+    "role": "admin",
+    "status": "active",
+    "createdAt": "2025-05-01T08:30:00.000Z",
+    "lastLogin": "2026-03-10T08:45:00.000Z"
+  },
+  {
+    "id": "usr_005",
+    "fullName": "getahun tamirat",
+    "email": "getahun@medlab.com",
+    "phone": "0923456789",
+    "role": "lab_technician",
+    "status": "active",
+    "createdAt": "2025-06-15T07:00:00.000Z",
+    "lastLogin": "2026-03-07T16:00:00.000Z"
+  },
+  {
+    "id": "usr_007",
+    "fullName": "Kalid Ali",
+    "email": "kalid@medlab.com",
+    "phone": "0945678901",
+    "role": "lab_technician",
+    "status": "active",
+    "createdAt": "2025-07-01T08:00:00.000Z",
+    "lastLogin": "2026-03-09T13:30:00.000Z"
+  },
+  {
+    "id": "usr_1774641942117",
+    "fullName": "dagim welde",
+    "email": "dagim@gmail.com",
+    "phone": "0901079992",
+    "role": "manager",
+    "status": "active",
+    "createdAt": "2026-03-27T20:05:42.117Z",
+    "lastLogin": null
+  }
+]
